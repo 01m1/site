@@ -52,7 +52,7 @@ function Home() {
                     href="https://www.st-andrews.ac.uk/subjects/computer-science/computer-science-bsc/direct/"
                     target="_blank"
                   >
-                    Direct Entry{' '}
+                    Direct Entry{" "}
                   </a>
                 </strong>
                 Computer Science student at the
@@ -62,7 +62,8 @@ function Home() {
                     href="https://www.st-andrews.ac.uk/"
                     target="_blank"
                   >
-                    {' '}University of St Andrews{' '}
+                    {" "}
+                    University of St Andrews{" "}
                   </a>
                 </strong>
               </div>
@@ -79,10 +80,47 @@ function Home() {
                 <strong>
                   <a
                     className="text-blue-500"
+                    href="https://the-trackr.com/"
+                    target="_blank"
+                  >
+                    {" "}
+                    Trackr
+                  </a>
+                </strong>
+              </div>
+            </p>
+            <strong className="text-gray-500 text-[10px] md:text-[12px] lg:text-[16px]">
+              (Dec 2026 - Present)
+            </strong>
+            <p className="pl-5 text-[10px] md:text-[12px] lg:text-xl flex items-center mt-5">
+              <div>
+                Software Engineer Intern at
+                <strong>
+                  <a
+                    className="text-blue-500"
+                    href="https://www.bamfunds.com/"
+                    target="_blank"
+                  >
+                    {" "}
+                    Balyasny Asset Management
+                  </a>
+                </strong>
+              </div>
+            </p>
+            <strong className="text-gray-500 text-[10px] md:text-[12px] lg:text-[16px]">
+              (Jun 2026 - Sep 2026)
+            </strong>
+            <p className="pl-5 text-[10px] md:text-[12px] lg:text-xl flex items-center mt-5">
+              <div>
+                Software Engineer Intern at
+                <strong>
+                  <a
+                    className="text-blue-500"
                     href="https://www.arm.com/"
                     target="_blank"
                   >
-                    {' '}Arm
+                    {" "}
+                    Arm
                   </a>
                 </strong>
               </div>
@@ -99,7 +137,8 @@ function Home() {
                     href="https://www.citadel.com/"
                     target="_blank"
                   >
-                    {' '}Citadel
+                    {" "}
+                    Citadel
                   </a>
                 </strong>
                 ,
@@ -109,7 +148,8 @@ function Home() {
                     href="https://www.flowtraders.com/"
                     target="_blank"
                   >
-                    {' '}SIG
+                    {" "}
+                    SIG
                   </a>
                 </strong>
                 , and
@@ -119,30 +159,14 @@ function Home() {
                     href="https://www.mlp.com/"
                     target="_blank"
                   >
-                    {' '}Millennium
+                    {" "}
+                    Millennium
                   </a>
                 </strong>
               </div>
             </p>
             <strong className="text-gray-500 text-[10px] md:text-[12px] lg:text-[16px]">
               (Mar 2025 - May 2025)
-            </strong>
-            <p className="pl-5 text-[10px] md:text-[12px] lg:text-xl flex items-center mt-5">
-              <div>
-                Ex-Software Engineer Intern at
-                <strong>
-                  <a
-                    className="text-blue-500"
-                    href="https://www.linkedin.com/company/prefessionalsltd/"
-                    target="_blank"
-                  >
-                  {' '}PreFessionals
-                  </a>
-                </strong>
-              </div>
-            </p>
-            <strong className="text-gray-500 text-[10px] md:text-[12px] lg:text-[16px]">
-              (Jul 2024 - Sep 2024)
             </strong>
             <hr className="text-gray-400 border-1 mb-5 mt-8 w-75 md:w-180 xl:w-180"></hr>
             <h1 className="text-2xl mb-4">Programming Languages</h1>
